@@ -2,7 +2,7 @@
 
 Versão web do meu dashboard de vendas em Power BI. O projeto original tinha a modelagem e as análises em SQL Server; aqui a mesma lógica foi reescrita em pandas e publicada como app interativo.
 
-**Demo:** _cole aqui o link do Render_
+**Demo:**: https://dashboard-vendas-streamlit.onrender.com/
 
 ## O que o app mostra
 
